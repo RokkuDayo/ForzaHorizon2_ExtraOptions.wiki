@@ -1,0 +1,1 @@
+Information about string tables and how they are used across the game.
