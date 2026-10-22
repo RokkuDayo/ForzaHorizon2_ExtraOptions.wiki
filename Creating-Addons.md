@@ -1,5 +1,7 @@
 # Addon Mod JSON Creation
 
+Information on how to use the diffing script required for generating the data used by the addon loader system.
+
 ## Database.json
 
 Select both a vanilla gamedbRC.slt and a modified one, then drop them into the batch file. It will export a JSON with all the changes.
