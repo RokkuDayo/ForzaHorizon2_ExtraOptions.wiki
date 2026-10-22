@@ -1,8 +1,8 @@
-# Addon Mod JSON Creation
+# Mod Structure.
 
 Information on how to create the files and data used by addons can be found here.
 
-# Mod Folder
+# Mod folder
 
 The structure for a mod folder will look like this:
 
@@ -67,7 +67,6 @@ Example:
         ├── media
             ├── TOY_SupraFast7_98
                 ├── TOY_SupraFast7_98.carbin.json
-        ├── plugins
         ├── database.json
         ├── mod.json
 ```
